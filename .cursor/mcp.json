@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-testcase-generator-mcp": {
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/build/index.js"
+      ]
+    }
+  }
+}

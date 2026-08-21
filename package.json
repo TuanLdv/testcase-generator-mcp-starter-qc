@@ -1,0 +1,52 @@
+{
+  "name": "ai-testcase-designer-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that generates comprehensive API test plans (positive, negative, edge cases) from endpoint metadata.",
+  "author": "Mallikarjun Roddannavar",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mallikarjun-Roddannavar/ai-testcase-designer-mcp.git"
+  },
+  "homepage": "https://github.com/Mallikarjun-Roddannavar/ai-testcase-designer-mcp",
+  "keywords": [
+    "AI",
+    "testcase",
+    "LLM",
+    "MCP",
+    "automation",
+    "OpenAPI",
+    "typescript",
+    "api-testing",
+    "excel"
+  ],
+  "bin": {
+    "AI Testcase Designer MCP": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "prepare": "npm run build",
+    "watch": "tsc --watch",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js",
+    "dev": "nodemon --watch build --exec \"node build/index.js\"",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "0.6.0",
+    "exceljs": "^4.3.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.11.24",
+    "jest": "^30.1.3",
+    "nodemon": "^3.1.10",
+    "ts-jest": "^29.4.4",
+    "typescript": "^5.3.3"
+  }
+}
